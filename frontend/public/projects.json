@@ -1,0 +1,122 @@
+[
+  {
+    "id": 0,
+    "country": "카타르",
+    "project": "NFPS Compression Project Phase 1 Package 5",
+    "status": "EPC 입찰중",
+    "lat": 24.27744300517748,
+    "lng": 52.36505417712023
+  },
+  {
+    "id": 1,
+    "country": "이집트",
+    "project": "Abu Tartur Phosphoric Acid Plant Phase 1 Project",
+    "status": "EPC 수주",
+    "lat": 26.324682168015944,
+    "lng": 32.23243537398782
+  },
+  {
+    "id": 2,
+    "country": "태국",
+    "project": "Map Ta Phut LNG Terminal Phase 3 Project",
+    "status": "EPC 수주",
+    "lat": 15.48003620921778,
+    "lng": 100.42640698350205
+  },
+  {
+    "id": 3,
+    "country": "베트남",
+    "project": "Block B to O Mon Offshore Gas Pipeline Project",
+    "status": "FEED/PMC 수주",
+    "lat": 14.183369497273116,
+    "lng": 108.53311491228163
+  },
+  {
+    "id": 4,
+    "country": "파키스탄",
+    "project": "Rawalpindi Refinery Modernization Project",
+    "status": "EPC 수주",
+    "lat": 29.977553558659814,
+    "lng": 68.86223804711996
+  },
+  {
+    "id": 5,
+    "country": "한국",
+    "project": "Kori 1 Nuclear Power Plant Decommissioning Project",
+    "status": "사업 승인",
+    "lat": 35.327696425748314,
+    "lng": 128.04167307168768
+  },
+  {
+    "id": 6,
+    "country": "미국",
+    "project": "Lake Charles LNG Export Terminal Project",
+    "status": "FID 대기",
+    "lat": 35.862197740744875,
+    "lng": -96.02119093156051
+  },
+  {
+    "id": 7,
+    "country": "미국",
+    "project": "Delfin FLNG Terminal First Train Project",
+    "status": "FID 대기",
+    "lat": 38.423415310069885,
+    "lng": -96.03275917631376
+  },
+  {
+    "id": 8,
+    "country": "미국",
+    "project": "Big Hollow Energy Center Project",
+    "status": "계획 단계",
+    "lat": 37.96145342968287,
+    "lng": -95.95385398434284
+  },
+  {
+    "id": 9,
+    "country": "멕시코",
+    "project": "Pacífico Mexinol Green & Blue Methanol Plant Project",
+    "status": "EPC 수주",
+    "lat": 24.508666286607895,
+    "lng": -101.41617187730783
+  },
+  {
+    "id": 10,
+    "country": "아일랜드",
+    "project": "Kilshane Gas-Fired Power Plant Project",
+    "status": "EPC 수주",
+    "lat": 54.03254171979147,
+    "lng": -6.7862616336180706
+  },
+  {
+    "id": 11,
+    "country": "핀란드",
+    "project": "Port of Rauma e-NG Plant Project",
+    "status": "계획 단계",
+    "lat": 61.964194735094765,
+    "lng": 24.417104722759696
+  },
+  {
+    "id": 12,
+    "country": "핀란드",
+    "project": "Kotka e-Methane Plant Phase 1 Project",
+    "status": "타당성 조사",
+    "lat": 61.90106030260607,
+    "lng": 26.050296508473814
+  },
+  {
+    "id": 13,
+    "country": "체코",
+    "project": "Melnik Combined Cycle Power Plant Phase 1 Project",
+    "status": "EPC 수주",
+    "lat": 51.075115127724345,
+    "lng": 14.968150374523386
+  },
+  {
+    "id": 14,
+    "country": "불가리아",
+    "project": "Kozloduy Nuclear Power Plant Unit 7 & 8 Project",
+    "status": "EPC 수주 예정",
+    "lat": 43.61685111906847,
+    "lng": 25.807265466245482
+  }
+]

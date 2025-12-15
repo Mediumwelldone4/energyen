@@ -1,0 +1,19 @@
+{
+  "name": "00.practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^5.0.0",
+    "tailwind-merge": "^3.4.0"
+  }
+}
